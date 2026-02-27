@@ -23,7 +23,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\src\Egauge.Net.Datapush\Egauge.Net.Datapush.csproj" />
+      <ProjectReference Include="..\..\src\Egauge.Net.Datapush\Egauge.Net.Datapush.csproj" />
     </ItemGroup>
 
     <ItemGroup>
