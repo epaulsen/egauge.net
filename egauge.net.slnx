@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Egauge.Net.DataPush.Tests/Egauge.Net.DataPush.Tests.csproj" />
+  <Project Path="src/Egauge.Net.Datapush/Egauge.Net.Datapush.csproj" />
+</Solution>
