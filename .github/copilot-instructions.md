@@ -16,7 +16,7 @@ This repository contains .NET libraries for working with eGauge energy meters. I
   - `Extensions/` – Extension methods for processing eGauge data push payloads
   - `DataPushConverter.cs` – Deserializes raw eGauge JSON into model objects
   - `DataPushNormalizer.cs` – Normalizes parsed data into time-series register readings
-- `Egauge.Net.DataPush.Tests/` – Unit tests for the core library
+- `test/Egauge.Net.DataPush.Tests/` – Unit tests for the core library
 
 ## Domain Context
 - **eGauge meters** are energy monitoring devices that push time-series data via HTTP POST in JSON format.
